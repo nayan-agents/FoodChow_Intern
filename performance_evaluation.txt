@@ -1,0 +1,12 @@
+FoodChow – Restaurant Busy Hour Prediction
+
+A machine learning project that uses Gradient Boosting Regression to predict
+hourly restaurant orders and identify busy periods. 
+Built using Python, Pandas, NumPy, Matplotlib, and Scikit-learn.
+MAE: 3.38 orders/hour
+RMSE: 4.65 orders/hour
+Training rows: 364
+Testing rows: 91
+Training period: first 28 days
+Testing period: final 7 days
+Dataset: synthetic sample data, not real FoodChow customer data.
